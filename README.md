@@ -24,7 +24,7 @@ A company is losing employees, which affects team performance and hiring costs, 
 | Attrition by Gender, Marital Status and Education Field | Attrition across employee groups |
 | Attrition by Travel Status and Over Time | Whether workload and travel are linked to leaving |
 
-Dashboard screenshots: Attached in the [screenshots](screenshots) folder.
+Dashboard screenshots: Attached in the [screenshots](https://github.com/nairaishwarya7215-DA/HR-Attrition-Analysis/tree/main/HR%20attrition/screenshots) folder.
 
 ## Tools & Tech Stack
 Excel · Power BI (DAX) · GitHub
@@ -35,7 +35,7 @@ Excel · Power BI (DAX) · GitHub
 [IBM HR Dataset – Kaggle](https://www.kaggle.com/datasets/ecemiscanli/ibm-hr-dataset)
 
 ## Business Requirements
-Full business requirements: [BRD](docs/BRD.pdf)
+Full business requirements: [BRD](https://github.com/nairaishwarya7215-DA/HR-Attrition-Analysis/tree/main/HR%20attrition/docs/BRD.pdf)
 
 ---
 © 2026 Aishwarya. Shared for portfolio viewing only; please do not reuse without permission.
